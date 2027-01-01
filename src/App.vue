@@ -1,11 +1,9 @@
-<script setup lang="ts"></script>
+<script setup lang="ts">
+import Home from './components/home.vue'
+const appName = "Infra Lab"
+const release = import.meta.env.VITE_APP_RELEASE ?? "local"
+</script>
 
 <template>
-  <h1>You did it!</h1>
-  <p>
-    Visit <a href="https://vuejs.org/" target="_blank" rel="noopener">vuejs.org</a> to read the
-    documentation
-  </p>
+  <Home :app-name="appName" :release="release" />
 </template>
-
-<style scoped></style>
